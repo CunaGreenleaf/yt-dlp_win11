@@ -4,6 +4,8 @@ Download YT vids from Win11
 > A simple user interface for the windows X86  version of  ty-dlp.
 
 ## Release History
+* 3.5.1
+    * ADD: Given timed delays for batch downloading. This will lessen the likely hood of YT bot trigger to a banned IP.
 * 3.5.0
     * Combined: V3 and V2.5 into a windows form with continue catch.
 * 3.0.0
